@@ -56,4 +56,4 @@ tasks:
   new-post:
     desc: Create new blog post
     cmds:
-      - hugo new content/post/{{.POST}}
+      - hugo new content/posts/{{.POST}}.md
